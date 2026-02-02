@@ -1,3 +1,72 @@
+# INTERVUE.ORG
+
+[![Repo](https://img.shields.io/badge/GitHub-INTERVUE.ORG-181717?logo=github)](https://github.com/sinhaarya04/INTERVUE.ORG)
+
+## Overview
+
+This is a Next.js landing page for Intervue.org with integrated AI interview functionality using HeyGen's streaming avatar technology.
+
+## Features
+
+- Project-specific implementation and experiments
+
+## Tech Stack
+
+- Node.js
+- React
+- Next.js
+- Tailwind CSS
+- pnpm
+
+## Getting Started
+
+### Prerequisites
+
+- Git
+- A recent runtime for the stack above (e.g., Python 3.10+ or Node 18+)
+
+### Installation
+
+```bash
+pnpm install
+```
+
+### Run / Usage
+
+```bash
+pnpm run dev
+```
+
+## Project Structure
+
+- `app/`
+- `components/`
+- `hooks/`
+- `lib/`
+- `public/`
+- `styles/`
+- `components.json`
+- `next.config.mjs`
+- `package-lock.json`
+- `package.json`
+
+## Roadmap
+
+- [ ] Add clearer usage examples and expected outputs
+- [ ] Add tests / CI (if applicable)
+- [ ] Document data sources and assumptions (if applicable)
+
+## License
+
+No license file found in this repository.
+
+
+---
+
+## Notes / Original README
+
+The content below is preserved from the previous README for reference.
+
 # Intervue Landing Page with AI Interview Integration
 
 This is a Next.js landing page for Intervue.org with integrated AI interview functionality using HeyGen's streaming avatar technology.
@@ -129,4 +198,4 @@ This is a Next.js landing page for Intervue.org with integrated AI interview fun
 - [ ] Custom avatar selection
 - [ ] Multi-language support
 - [ ] Interview scoring and feedback
-- [ ] Integration with job application systems 
+- [ ] Integration with job application systems
