@@ -47,8 +47,8 @@ export function useAIInterview(candidateInfo: CandidateInfo) {
   const fetchAccessToken = useCallback(async (): Promise<string> => {
     const res = await fetch("https://api.heygen.com/v1/streaming.create_token", {
       method: "POST",
-      headers: { 
-        "x-api-key": "REDACTED" 
+      headers: {
+        "x-api-key": process.env.NEXT_PUBLIC_HEYGEN_API_KEY ?? ""
       },
     })
     return (await res.json()).data.token
@@ -85,7 +85,7 @@ export function useAIInterview(candidateInfo: CandidateInfo) {
       avatarRef.current = new StreamingAvatar({ token })
       
       oaAssistantRef.current = new OpenAIAssistant(
-        "REDACTED",
+        process.env.NEXT_PUBLIC_OPENAI_API_KEY ?? "",
         candidateInfo.role
       )
       await oaAssistantRef.current.initialize()
