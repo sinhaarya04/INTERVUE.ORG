@@ -74,6 +74,7 @@ lib/interview/
 ├── openai-assistant.ts       # GPT integration
 └── av-helper.ts              # Audio/video plumbing
 public/worker-emotion.js      # Emotion-detection worker thread
+interview-simulator/          # Earlier Create React App prototype (HeyGen avatar + OpenAI replies), see its README
 ```
 
 ## 🔐 Security Notes
